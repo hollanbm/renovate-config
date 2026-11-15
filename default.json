@@ -41,6 +41,27 @@
       ],
       "dependencyDashboardApproval": true,
       "automerge": false
+    },
+    {
+      "description": "Group non-major mise tool updates",
+      "matchManagers": ["mise"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "mise dependencies",
+      "groupSlug": "mise-dependencies",
+      "minimumReleaseAge": "1 day",
+      "minimumReleaseAgeBehaviour": "timestamp-required",
+      "automerge": true
+    },
+    {
+      "description": "Group non-major mise action updates with mise tools",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["jdx/mise-action"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "mise dependencies",
+      "groupSlug": "mise-dependencies",
+      "minimumReleaseAge": "1 day",
+      "minimumReleaseAgeBehaviour": "timestamp-required",
+      "automerge": true
     }
   ],
   "vulnerabilityAlerts": {

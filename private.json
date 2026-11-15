@@ -14,6 +14,19 @@
       "minimumReleaseAge": "3 days"
     },
     {
+      "description": "Use a 1-day release age for non-major mise tools",
+      "matchManagers": ["mise"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "minimumReleaseAge": "1 day"
+    },
+    {
+      "description": "Use a 1-day release age for non-major mise action updates",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["jdx/mise-action"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "minimumReleaseAge": "1 day"
+    },
+    {
       "matchUpdateTypes": [
         "major"
       ],
